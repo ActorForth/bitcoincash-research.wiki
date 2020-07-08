@@ -11,9 +11,9 @@ https://www.bitcoinunlimited.info/resources/BUarticles.pdf
 A relatively new bitcoin cash node
 https://read.cash/@jonald_fyookball/understanding-the-differences-between-bitcoin-abc-and-bchn-d11972e4
 
-| Node name  | Programming language used | built in wallet |
-| ------------- | ------------- | ------------- |
-| BCHD  | Go  | no |
-| Bitcoin-ABC  | c , c++  | yes |
-| Bitcoin unlimited  | c , c++ | yes |
-| Bitcoin Cash Node  | c , c++  | yes |
+| Node name  | Programming language used | built in wallet | connect protocol |
+| ------------- | ------------- | ------------- | ------------- |
+| BCHD  | Go  | no | grpc , JSON-rpc (websocket and http) |
+| Bitcoin-ABC  | c , c++  | yes | |
+| Bitcoin unlimited  | c , c++ | yes | JSON-rpc http |
+| Bitcoin Cash Node  | c , c++  | yes | |
