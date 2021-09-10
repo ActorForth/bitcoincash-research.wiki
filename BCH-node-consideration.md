@@ -6,6 +6,7 @@ https://github.com/gcash/bchwallet#bchwallet
 https://coingeek.com/bch-developer-fee-explained-tax-or-security/~~
 ### BitcoinUnlimited
 Bitcoin unlimited is fork from bitcoin core. that have a clear governmental policy of the project. mainly written in c , c++
+Great integration with Electrum indexer
 https://www.bitcoinunlimited.info/resources/BUarticles.pdf
 ### Bitcoin Cash Node
 A relatively new bitcoin cash node
