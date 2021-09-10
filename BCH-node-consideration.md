@@ -17,3 +17,6 @@ https://read.cash/@jonald_fyookball/understanding-the-differences-between-bitcoi
 | Bitcoin-ABC  | c , c++  | yes | |
 | Bitcoin unlimited  | c , c++ | yes | JSON-rpc http |
 | Bitcoin Cash Node  | c , c++  | yes | |
+
+See all node popularity here
+https://blockchair.com/bitcoin-cash/nodes
